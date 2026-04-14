@@ -1,0 +1,8 @@
+git init
+git add .
+git commit -m "file.java"
+git switch -c main
+branch status
+git remote add origin https://github.com/ahersoham97-AI/DSAMiniproject.git
+git branch -M main
+git push -u origin main
